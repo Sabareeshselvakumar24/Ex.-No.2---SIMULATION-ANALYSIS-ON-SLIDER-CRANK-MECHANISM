@@ -30,7 +30,7 @@
 
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-06 at 6 06 04 PM" src="https://github.com/user-attachments/assets/51a509e4-e67b-492c-9897-edcda2aef049" />
 
-### Name:Sabarees S
+### Name:Sabareesh
 ### Register Number:26019401 
 
 ## RESULT:
